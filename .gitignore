@@ -1,0 +1,12 @@
+/bin/
+/dist/
+*.test
+*.out
+*.prof
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/deploy/.local/
+.remember/
