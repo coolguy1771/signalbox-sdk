@@ -2,6 +2,8 @@ module github.com/coolguy1771/signalbox-sdk
 
 go 1.27.0
 
+toolchain go1.27.5
+
 require (
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/caarlos0/env/v11 v11.4.2
